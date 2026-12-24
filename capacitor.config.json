@@ -1,0 +1,21 @@
+{
+  "appId": "de.gartenpilot.ios",
+  "appName": "GartenPilot",
+  "webDir": "www",
+  "backgroundColor": "#0B1813",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0B1813",
+    "scrollEnabled": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 400,
+      "launchFadeOutDuration": 250,
+      "backgroundColor": "#0B1813",
+      "showSpinner": false
+    }
+  }
+}
