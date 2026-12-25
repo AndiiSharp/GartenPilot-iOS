@@ -7,13 +7,13 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>de</string>
 	<key>CFBundleLocalizations</key>
-	<array><string>de</string><string>en</string></array>
+	<array><string>de</string></array>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>GartenPilot nutzt die Kamera, um Saatguttütchen, Pflanzenetiketten und Düngerpackungen lokal per OCR zu scannen. Alle Bilder bleiben auf deinem Gerät.</string>
+	<string>GartenPilot nutzt die Kamera, um Saatguttütchen zu scannen. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>GartenPilot liest von dir ausgewählte Fotos von Saatgut und Pflanzen lokal ein. Alle Bilder bleiben auf deinem Gerät.</string>
+	<string>GartenPilot liest von dir ausgewählte Fotos von Saatguttütchen ein. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSFaceIDUsageDescription</key>
 	<string>Mit Face ID entsperrst du GartenPilot.</string>
 	<key>CFBundleDisplayName</key>

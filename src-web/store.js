@@ -6,11 +6,11 @@ export function defaultSettings() {
   return {
     onboardingDone: false,
     colorWorld: "WALDMOOS",
-    darkMode: true,
+    darkMode: false,
     depth3dEnabled: true,
     highContrast: false,
     reducedMotion: false,
-    remindersEnabled: true,
+    remindersEnabled: false,
     reminderHour: 8,
     summerModeAuto: true,
     appLockEnabled: false,
@@ -65,6 +65,9 @@ export function loadState() {
 export function saveState(st) {
   localStorage.setItem(KEY, JSON.stringify(st));
 }
+
+export const savedRaw = () => localStorage.getItem(KEY);
+export const clearState = () => localStorage.removeItem(KEY);
 
 export function allocId(st) {
   const id = st.nextId || 1;

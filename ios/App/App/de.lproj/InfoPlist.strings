@@ -1,3 +1,3 @@
-NSCameraUsageDescription = "GartenPilot nutzt die Kamera, um Saatguttütchen, Pflanzenetiketten und Düngerpackungen lokal per OCR zu scannen.";
-NSPhotoLibraryUsageDescription = "GartenPilot importiert ausgewählte Fotos lokal.";
+NSCameraUsageDescription = "GartenPilot nutzt die Kamera, um Saatguttütchen zu scannen. Die Bilder bleiben auf deinem Gerät.";
+NSPhotoLibraryUsageDescription = "GartenPilot liest von dir ausgewählte Fotos von Saatguttütchen ein. Die Bilder bleiben auf deinem Gerät.";
 NSFaceIDUsageDescription = "Mit Face ID entsperrst du GartenPilot.";

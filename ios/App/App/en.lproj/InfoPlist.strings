@@ -1,3 +1,0 @@
-NSCameraUsageDescription = "GartenPilot uses the camera to scan seed packets, plant labels, and fertilizer packs locally via OCR.";
-NSPhotoLibraryUsageDescription = "GartenPilot imports selected photos locally.";
-NSFaceIDUsageDescription = "Use Face ID to unlock GartenPilot.";

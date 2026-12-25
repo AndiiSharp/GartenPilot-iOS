@@ -189,10 +189,10 @@ export const GardenVitalityEngine = {
       : total >= 85 ? "Garten in Bestform"
       : total >= 65 ? "Vital & gut gepflegt"
       : "Garten im Aufbau";
-    const nextActionHint = overdue > 0 ? overdue + " Pflanze(n) sind überfällig — jetzt direkt im Gieß-Radar abhaken."
+    const nextActionHint = overdue > 0 ? overdue + " Pflanze(n) sind überfällig — jetzt in der Gießrunde abhaken."
       : dueToday > 0 ? dueToday + " Pflanze(n) stehen heute zum Gießen an."
       : fertDue > 0 ? fertDue + " Pflanze(n) freuen sich wieder über eine Düngung."
-      : activePlants.length === 0 ? "Lege deine ersten Pflanzen aus den 36 deutschen Vorlagen an."
+      : activePlants.length === 0 ? "Lege deine ersten Pflanzen aus den Vorlagen an."
       : "Alles im grünen Bereich — ideal für Aussaatkalender, Beetplan oder Erntebuch.";
 
     return {
@@ -618,6 +618,7 @@ GardenPlantDoctorEngine.containerSizeGuides = [
   { cropName: "Kräuter (Basilikum/Rosmarin)", minVolumeLiters: 5, minDepthCm: 18, plantsPerPot: "1–2 Pflanzen / Topf", tip: "Mediterrane Kräuter nie zusammen mit durstigem Basilikum in denselben Topf." },
 ];
 
+const LOCATION_LABELS = { FREILAND: "Freiland", HOCHBEET: "Hochbeet", BALKON: "Balkon", GEWAECHSHAUS: "Gewächshaus", FENSTERBANK: "Fensterbank", TERRASSE: "Terrasse" };
 export const GardenPreservationAndSeasonalEngine = {
   bedBlueprints,
   organicTonics,
@@ -639,7 +640,7 @@ export const GardenPreservationAndSeasonalEngine = {
       schedule.push({
         dayNumber: d,
         dateLabel: weekdayShort(date) + " " + pad(date.d) + "." + pad(date.m) + ".",
-        plantsToWater: due.map((p) => p.name + " (" + p.location + ")"),
+        plantsToWater: due.map((p) => p.name + " (" + (LOCATION_LABELS[p.location] || p.location) + ")"),
         estimatedLiters: liters,
       });
     }
@@ -708,7 +709,7 @@ export const GardenAnalyticsEngine = {
     }).length;
     const activeDays = new Set(activeLogs.map((l) => dateKey(localDateFromEpoch(l.performedAt))));
     let streak = 0;
-    let cursor = today;
+    let cursor = activeDays.has(dateKey(today)) ? today : addDays(today, -1);
     while (activeDays.has(dateKey(cursor))) {
       streak++;
       cursor = addDays(cursor, -1);

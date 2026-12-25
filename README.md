@@ -1,8 +1,11 @@
-# GartenPilot iOS (v1.0)
+# GartenPilot für iOS
 
-100 % offline Garten-, Pflanzenpflege-, Beetplan-, Saatgut-, Ernte- und Pflanzendoktor-App für iPhone & iPad.
+Gießplan, Beetplan, Aussaat, Saatgut und Ernte für deinen Garten. Ohne Konto, ohne Werbung, ohne Internet.
 
-- **Tests:** 26/26 aus `GartenPilotCoreTest.kt` portiert (`npm ci && npm test && npm run build`)
-- **Hinweis:** Auf dieser Linux-Box lief kein macOS-/Xcode-Simulator-Build; der fertige Workflow liegt in `ci/ios-build.yml`.
+Watering plan, bed planner, sowing, seeds and harvest for your garden. No account, no ads, no internet. The app is in German.
 
-Copyright © 2026 Andrej Uvalic. Alle Rechte vorbehalten.
+- Web-Oberfläche: `src-web/` (Vanilla JS, Capacitor), iOS-Projekt: `ios/`
+- `npm ci && npm test && npm run build && npx cap sync ios`
+- [Support](https://andiisharp.github.io/GartenPilot-iOS/support.html) · [Datenschutz / Privacy](https://andiisharp.github.io/GartenPilot-iOS/privacy.html)
+
+© 2026 Andrej Uvalic. Alle Rechte vorbehalten. / All rights reserved.
